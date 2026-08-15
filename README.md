@@ -1,3 +1,5 @@
+
+
 # gpu-watcher
 
 ![mark](http://cdn.iblue.tech/img/20191024/XCGoYOOFxAnG.png?imageslim)
@@ -13,7 +15,7 @@ pip install yaml pynvml
 
 server:
 ```bash
-pip install yaml pynvml flask
+pip install yaml flask
 ```
 
 ## 使用方式
